@@ -37,9 +37,9 @@
 <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - moul&#39;s gno.land contracts (p/moul, r/moul) — versioned, self-contained, CI-tested against gno master</li>
 <li><a href="https://github.com/moul/gnomputer">moul/gnomputer</a> - </li>
 <li><a href="https://github.com/moul/maintainer-ping-workflow">moul/maintainer-ping-workflow</a> - </li>
-<li><a href="https://github.com/moul/mnemos-strava">moul/mnemos-strava</a> - </li>
 <li><a href="https://github.com/moul/shortcuts-if-false">moul/shortcuts-if-false</a> - Apple Shortcuts custom if-false control flow block</li>
 <li><a href="https://github.com/moul/gno-1">moul/gno-1</a> - gno dev stuff</li>
+<li><a href="https://github.com/moul/revbro">moul/revbro</a> - </li>
 <li><a href="https://github.com/search?o=desc&q=user%3Amoul+created%3A%3E2022-01-01&s=updated&type=Repositories">...</a></li>
 
 </ul>
@@ -124,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1796151016.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1796154322.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
