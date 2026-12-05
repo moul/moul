@@ -92,9 +92,9 @@
   
   <li><a href="https://github.com/decentralizetech">decentralizetech</a>
   <li><a href="https://github.com/CeylanBerlin">CeylanBerlin</a>
-  <li><a href="https://github.com/Kos-M">Kos-M</a>
   <li><a href="https://github.com/qossz">qossz</a>
   <li><a href="https://github.com/RandyMcMillan">RandyMcMillan</a>
+  <li><a href="https://github.com/jwardup">jwardup</a>
   </ul>
 
   <h4>💬 Feedback</h4>
@@ -124,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1796507029.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1796510633.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
