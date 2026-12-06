@@ -21,6 +21,7 @@
 <h4>🌱 last projects</h4>
 <ul>
 
+<li><a href="https://github.com/moul/gnotx">moul/gnotx</a> - A gnokey drop-in with RPC fallback and measured gas. Personal tool, not audited.</li>
 <li><a href="https://github.com/moul/gnolive">moul/gnolive</a> - Watch a Gno source file and print its parseable revisions</li>
 <li><a href="https://github.com/moul/gh-report">moul/gh-report</a> - Deterministic GitHub issue and pull request triage reports from GraphQL snapshots</li>
 <li><a href="https://github.com/moul/gno-moul-mobile">moul/gno-moul-mobile</a> - A native iOS app for gno.land realms: session onboarding without a master key on the phone</li>
@@ -39,7 +40,6 @@
 <li><a href="https://github.com/moul/maintainer-ping-workflow">moul/maintainer-ping-workflow</a> - </li>
 <li><a href="https://github.com/moul/shortcuts-if-false">moul/shortcuts-if-false</a> - Apple Shortcuts custom if-false control flow block</li>
 <li><a href="https://github.com/moul/gno-1">moul/gno-1</a> - gno dev stuff</li>
-<li><a href="https://github.com/moul/revbro">moul/revbro</a> - </li>
 <li><a href="https://github.com/search?o=desc&q=user%3Amoul+created%3A%3E2022-01-01&s=updated&type=Repositories">...</a></li>
 
 </ul>
@@ -124,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1796579035.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1796582629.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
