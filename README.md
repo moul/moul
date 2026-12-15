@@ -65,13 +65,15 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
+  <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/540">feat(grants): batch at a glance, new vs top-up vs settled and five charts</a> (today) </li>
+  
+  <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/539">feat(grants): load the review sheet from Google, default sender and mode from server config</a> (today) </li>
+  
+  <li><a href="https://github.com/moul/gnotx">moul/gnotx</a> - <a href="https://github.com/moul/gnotx/pull/2">feat: prefer the owner&#39;s private RPCs when a 300 ms probe finds them fresh</a> (today) </li>
+  
   <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/538">feat(grants): redesign /grants as a four-step payout flow</a> (today) </li>
   
   <li><a href="https://github.com/gnolang/tmkms">gnolang/tmkms</a> - <a href="https://github.com/gnolang/tmkms/pull/16">feat(signing): secp256k1 consensus keys for gno (softsign and yubihsm)</a> (today) </li>
-  
-  <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/537">feat(grants): batch 2 eligibility list from the screening sheet, topup or new mode, mainnet id fix</a> (today) </li>
-  
-  <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/536">feat: hidden /grants page measuring publish cost and generating the next gas-grant batch</a> (1 day ago) </li>
   
   </ul>
 
@@ -122,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1797360473.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1797363829.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
