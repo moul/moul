@@ -65,11 +65,11 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1077">Add a weight to llvm_workload</a> (4 days ago) </li>
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1077">Add a weight to llvm_workload</a> (5 days ago) </li>
   
-  <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/541">fix(grants): batch 2 usage fixes, mode trap, batches sent, run confidence and cutoff</a> (5 days ago) </li>
+  <li><a href="https://github.com/gnoverse/gnoscope">gnoverse/gnoscope</a> - <a href="https://github.com/gnoverse/gnoscope/pull/541">fix(grants): batch 2 usage fixes, mode trap, batches sent, run confidence and cutoff</a> (6 days ago) </li>
   
-  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/437">feat(perp): demo v2, vault shares, keeper reward, gnodev scenario</a> (5 days ago) </li>
+  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/437">feat(perp): demo v2, vault shares, keeper reward, gnodev scenario</a> (6 days ago) </li>
   
   </ul>
 
@@ -120,7 +120,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1797896638.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1797900568.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
