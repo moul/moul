@@ -65,11 +65,11 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1122">Add regression tests for tgmath.h and compiling in a link call</a> (today) </li>
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1122">Add regression tests for tgmath.h and compiling in a link call</a> (1 day ago) </li>
   
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1121">Resolve e2e shell test binaries with rlocation</a> (today) </li>
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1121">Resolve e2e shell test binaries with rlocation</a> (1 day ago) </li>
   
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1107">Add an e2e test for libFuzzer with a custom main</a> (2 days ago) </li>
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1107">Add an e2e test for libFuzzer with a custom main</a> (3 days ago) </li>
   
   </ul>
 
@@ -120,7 +120,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1798155835.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1798159844.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
