@@ -65,11 +65,13 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
+  <li><a href="https://github.com/hermeticbuild/rules_zig">hermeticbuild/rules_zig</a> - <a href="https://github.com/hermeticbuild/rules_zig/pull/764">test: run Zig targets linked against cc_shared_library and alwayslink libraries</a> (today) </li>
+  
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1140">Only offer generate_pdb_file on Windows targets</a> (today) </li>
+  
   <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1122">Add regression tests for tgmath.h and compiling in a link call</a> (2 days ago) </li>
   
   <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1121">Resolve e2e shell test binaries with rlocation</a> (2 days ago) </li>
-  
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1107">Add an e2e test for libFuzzer with a custom main</a> (4 days ago) </li>
   
   </ul>
 
@@ -120,7 +122,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1798292633.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1798296240.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
