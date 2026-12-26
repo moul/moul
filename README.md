@@ -65,6 +65,10 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
+  <li><a href="https://github.com/bazel-contrib/rules_go">bazel-contrib/rules_go</a> - <a href="https://github.com/bazel-contrib/rules_go/pull/4877">config: add cgo_copts setting for cgo-only compiler options</a> (today) </li>
+  
+  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/438">feat(advent): final state for the 2026 season</a> (today) </li>
+  
   <li><a href="https://github.com/bazelbuild/bazel-central-registry">bazelbuild/bazel-central-registry</a> - <a href="https://github.com/bazelbuild/bazel-central-registry/pull/12617">libarchive@3.8.12</a> (today) </li>
   
   <li><a href="https://github.com/hermeticbuild/rules_zig">hermeticbuild/rules_zig</a> - <a href="https://github.com/hermeticbuild/rules_zig/pull/764">test: run Zig targets linked against cc_shared_library and alwayslink libraries</a> (today) </li>
@@ -120,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1798299836.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1798303436.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
