@@ -65,22 +65,22 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1143">Train the LLVM prebuilts on C&#43;&#43; too</a> (1 day ago) </li>
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1143">Train the LLVM prebuilts on C&#43;&#43; too</a> (2 days ago) </li>
   
-  <li><a href="https://github.com/bazel-contrib/rules_go">bazel-contrib/rules_go</a> - <a href="https://github.com/bazel-contrib/rules_go/pull/4877">config: add cgo_copts setting for cgo-only compiler options</a> (2 days ago) </li>
+  <li><a href="https://github.com/bazel-contrib/rules_go">bazel-contrib/rules_go</a> - <a href="https://github.com/bazel-contrib/rules_go/pull/4877">config: add cgo_copts setting for cgo-only compiler options</a> (3 days ago) </li>
   
-  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/438">feat(advent): final state for the 2026 season</a> (2 days ago) </li>
+  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/438">feat(advent): final state for the 2026 season</a> (3 days ago) </li>
   
-  <li><a href="https://github.com/bazelbuild/bazel-central-registry">bazelbuild/bazel-central-registry</a> - <a href="https://github.com/bazelbuild/bazel-central-registry/pull/12617">libarchive@3.8.12</a> (2 days ago) </li>
+  <li><a href="https://github.com/bazelbuild/bazel-central-registry">bazelbuild/bazel-central-registry</a> - <a href="https://github.com/bazelbuild/bazel-central-registry/pull/12617">libarchive@3.8.12</a> (3 days ago) </li>
   
-  <li><a href="https://github.com/hermeticbuild/rules_zig">hermeticbuild/rules_zig</a> - <a href="https://github.com/hermeticbuild/rules_zig/pull/764">test: run Zig targets linked against cc_shared_library and alwayslink libraries</a> (2 days ago) </li>
+  <li><a href="https://github.com/hermeticbuild/rules_zig">hermeticbuild/rules_zig</a> - <a href="https://github.com/hermeticbuild/rules_zig/pull/764">test: run Zig targets linked against cc_shared_library and alwayslink libraries</a> (3 days ago) </li>
   
   </ul>
 
   <h4>📓 Gists I wrote</h4>
   <ul>
   <li><a href="https://gist.github.com/47edc74eb026d52c113510e0daf99ad0">gno changelog: chain/test12 → test13 (master HEAD) — full PR-linked changelog</a> (6 months ago)</li>
-  <li><a href="https://gist.github.com/a885bbf60592db441ae102a43cca9d47">Investigation: gnoswap tainted-readonly fix in PR #5747 — necessary or codebase-fixable?</a> (6 months ago)</li>
+  <li><a href="https://gist.github.com/a885bbf60592db441ae102a43cca9d47">Investigation: gnoswap tainted-readonly fix in PR #5747 — necessary or codebase-fixable?</a> (7 months ago)</li>
   <li><a href="https://gist.github.com/32675996ca746a2e8367aafcf0461717">Cross-platform host probe — emits a TOML report identifying the machine. Source: github.com/moul/nixpkgs/inventory/probe.sh</a> (7 months ago)</li>
   <li><a href="https://gist.github.com/736f84e2655a456d444e40dac6813f5e">gnoland1 post-initial-genesis activity report (halt @ 703411)</a> (8 months ago)</li>
   <li><a href="https://gist.github.com/f28f4b12864fd40a2ca6b6c20294da27">std.gno</a> (2 years ago)</li>
@@ -124,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1798501475.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1798506083.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
