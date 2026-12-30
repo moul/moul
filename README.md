@@ -65,15 +65,15 @@
   <h4>💪 Recent PRs</h4>
   <ul>
   
-  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/440">chore: drop internal notes from the tree</a> (today) </li>
+  <li><a href="https://github.com/moul/sshportal">moul/sshportal</a> - <a href="https://github.com/moul/sshportal/pull/490">build: optional Bazel build, 7 targets with real SQLite from one machine</a> (today) </li>
   
-  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/439">fix(gnocontracts): bring the main preview back under its publish cap</a> (today) </li>
+  <li><a href="https://github.com/moul/depviz">moul/depviz</a> - <a href="https://github.com/moul/depviz/pull/733">perf: index source_refs by node, batch the GitHub sync in transactions</a> (today) </li>
   
-  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1143">Train the LLVM prebuilts on C&#43;&#43; too</a> (2 days ago) </li>
+  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/440">chore: drop internal notes from the tree</a> (1 day ago) </li>
   
-  <li><a href="https://github.com/bazel-contrib/rules_go">bazel-contrib/rules_go</a> - <a href="https://github.com/bazel-contrib/rules_go/pull/4877">config: add cgo_copts setting for cgo-only compiler options</a> (3 days ago) </li>
+  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/439">fix(gnocontracts): bring the main preview back under its publish cap</a> (1 day ago) </li>
   
-  <li><a href="https://github.com/moul/gno-contracts">moul/gno-contracts</a> - <a href="https://github.com/moul/gno-contracts/pull/438">feat(advent): final state for the 2026 season</a> (3 days ago) </li>
+  <li><a href="https://github.com/hermeticbuild/hermetic-llvm">hermeticbuild/hermetic-llvm</a> - <a href="https://github.com/hermeticbuild/hermetic-llvm/pull/1143">Train the LLVM prebuilts on C&#43;&#43; too</a> (3 days ago) </li>
   
   </ul>
 
@@ -124,7 +124,7 @@
 
   <img src="https://github-readme-stats.vercel.app/api?username=moul&count_private=true&show_icons=true"/>
 
-  <img src="https://img.shields.io/date/1798587839.svg?label=build&colorB=purple" />
+  <img src="https://img.shields.io/date/1798591858.svg?label=build&colorB=purple" />
 
  <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> <details><summary>Click!</summary> Thank you 😎 </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details> </details>
 </details>
